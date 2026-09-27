@@ -1,0 +1,2 @@
+# Optional dependency for the conventional high-accuracy MPC baseline.
+osqp>=1.0,<2

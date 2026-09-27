@@ -1,0 +1,100 @@
+{
+  "closed_loop": {
+    "maximum_input_violation": 0.0,
+    "mean_cost_over_osqp_by_budget": {
+      "augl2o": [
+        12.101104259428372,
+        1.6798508843027755,
+        1.3088442684665784,
+        1.0583524557293358,
+        1.0336536430242438,
+        1.0478302596547522,
+        1.0819652560422248
+      ],
+      "lgl2o": [
+        12.101104259428372,
+        1.6403648525775059,
+        1.2751460777936188,
+        1.0506311143667735,
+        1.0257106944427217,
+        1.0212949654929653,
+        1.016713157446114
+      ],
+      "ours": [
+        12.101104259428372,
+        1.6199408126404597,
+        1.315654629602184,
+        1.1226161914242332,
+        1.0608032892542678,
+        1.0497172452827912,
+        1.0345554597732816
+      ],
+      "pgd": [
+        12.101104259428373,
+        2.7029508145865324,
+        2.114025002632686,
+        1.7839415372521503,
+        1.5469594855750488,
+        1.3897051278462917,
+        1.2221259541973601
+      ]
+    },
+    "osqp_mean_cost": 32.05757623011441
+  },
+  "manifest": {
+    "checkpoints": [
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_multiseed_256/seed_86001/best.pt",
+        "sha256": "fe48925e6fda7934b18978e97ee5b2692a83f14201a611c8f3610d00881546ef"
+      },
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_multiseed_256/seed_86002/best.pt",
+        "sha256": "6f7d03d595f7df7bef4ef4d1a61fd576c4c1f38356e4eb874cd13467baa404e7"
+      },
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_multiseed_256/seed_86003/best.pt",
+        "sha256": "32bd4adc9c481b987814af76ea0a3cef0e5a1f28ef3e0d4560b21da7c7e0a817"
+      },
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_nondecaying_multiseed_256/seed_86001/best.pt",
+        "sha256": "700a2836a89222b2648bf3ecc4c675076dcfb104be9242714c8daa12282f8a75"
+      },
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_nondecaying_multiseed_256/seed_86002/best.pt",
+        "sha256": "99a0bc43db78532c0034aef1863b68ed460aad692795ed444a59a90c70f29a89"
+      },
+      {
+        "path": "outputs/mpc_quadcopter/constant_yaw_rollout_h50_nondecaying_multiseed_256/seed_86003/best.pt",
+        "sha256": "d24b78b44b5c70e34e2e9352e3fb1e134dbcff0848091f516e1dd353b38238fd"
+      }
+    ],
+    "closed_loop_budgets": [
+      0,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200
+    ],
+    "cold_start": true,
+    "control_horizon": 30,
+    "dataset_path": "outputs/mpc_quadcopter/constant_yaw_rollout_confirm/seed_83001/test.pt",
+    "dataset_sha256": "d4ad21ba298ac6c3e2641a0d75aba9203b2163ee49240a8872cea9936f389309",
+    "episodes": 64,
+    "paired_initial_states_references_disturbances": true,
+    "qp_budgets": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200
+    ],
+    "split": "test",
+    "threads": 1
+  }
+}

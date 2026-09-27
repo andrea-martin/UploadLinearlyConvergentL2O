@@ -1,0 +1,2 @@
+# Optional dependency for high-accuracy logistic-regression references.
+scipy>=1.10,<2

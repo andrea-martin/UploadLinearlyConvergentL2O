@@ -1,0 +1,5 @@
+# Reference environment for the frozen MNIST logistic experiment (Python 3.11.5).
+torch==2.2.2
+numpy==1.26.4
+scipy==1.17.1
+matplotlib==3.11.1
