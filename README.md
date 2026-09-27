@@ -1,19 +1,7 @@
 # Learning to optimize with linear convergence guarantees
 
-Corrected PyTorch infrastructure for the numerical experiments associated with
-the manuscript *Learning to Optimize with Guarantees: A Complete
+PyTorch implementation of the code to reproduce the numerical experiments included in the manuscript *Learning to Optimize with Guarantees: A Complete
 Characterization of Linearly Convergent Algorithms*.
-
-The active implementation uses:
-
-- explicitly batched recurrent states with no cross-task leakage;
-- genuine full-dataloader epochs and validation-based checkpoints;
-- deterministic train, validation, and test task streams;
-- memory-aware rollout recording modes;
-- exact condensed state-reference tracking objectives;
-- explicit time-varying reference windows for receding-horizon MPC;
-- exact box feasibility for augmented projected-gradient MPC;
-- paired-reference, initial-state, and disturbance closed-loop evaluation.
 
 ## Repository layout
 
